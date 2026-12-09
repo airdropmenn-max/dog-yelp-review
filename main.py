@@ -1,7 +1,7 @@
 """A Dog's One-Line Yelp Review — make.fun entry.
 
-Writes one short Yelp review, written by a dog about the squirrel
-park, to /output/entry.txt. Standard library only, no network, no
+Writes one short Yelp review, written by a dog about the vet,
+to /output/entry.txt. Standard library only, no network, no
 input files: the review is a fixed string, so every run produces
 byte-identical output.
 """
@@ -10,8 +10,9 @@ import os
 from pathlib import Path
 
 REVIEW = (
-    "The park had a thousand squirrels, one perfect smell, "
-    "and zero squirrels caught. Five stars \u2014 the chase is the treat."
+    "The vet poked my butt, smelled like other dogs, "
+    "and gave me a treat after. Five stars \u2014 the only place "
+    "betrayal tastes like chicken."
 )
 
 
